@@ -102,4 +102,4 @@ java -jar target/forumHub-0.0.1-SNAPSHOT.jar
 
 Desenvolvido por **Daiane Caroline Laurenti**, estudante de Análise e Desenvolvimento de Sistemas.
 
-[Portfólio](https://portfolio-daiane-wheat.vercel.app) · [GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
+[Portfólio](https://portfolio-daiane-wheat.vercel.app) · [GitHub](https://github.com/laurenti02) · laurentidaianec@gmail.com
