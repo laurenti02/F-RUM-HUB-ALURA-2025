@@ -1,13 +1,15 @@
-<h1 align="center">ForumHub API</h1>
-<br>
+# Fórum Hub API
 
-![ONE](https://github.com/laurenti02?tab=repositories)
+> API REST de fórum com cursos, tópicos, respostas e autenticação JWT — challenge Oracle Next Education + Alura.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
 API do Forum Hub
 
 
 
 ## Descrição
-Este projeto implementa uma API REST criada para o challange Forum HUB. Ele oferece operações para criar, listar, atualizar e excluir cursos, tópicos, respostas e usuários, além de funcionalidades de autenticação e autorização com tokens JWT.
+Este projeto implementa uma API REST criada para o challenge Forum HUB. Ele oferece operações para criar, listar, atualizar e excluir cursos, tópicos, respostas e usuários, além de funcionalidades de autenticação e autorização com tokens JWT.
 
 
 <br>
@@ -93,3 +95,11 @@ java -jar target/forumHub-0.0.1-SNAPSHOT.jar
 
 #### Contribuição e Licença
 - Este projeto está licenciado sob a MIT License. Sinta-se à vontade para contribuir e enviar pull requests para melhorar este projeto.
+
+---
+
+## Autoria
+
+Desenvolvido por **Daiane Caroline Laurenti**, estudante de Análise e Desenvolvimento de Sistemas.
+
+[GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
